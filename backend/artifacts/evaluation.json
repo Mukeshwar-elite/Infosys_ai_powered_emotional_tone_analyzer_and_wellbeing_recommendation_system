@@ -1,0 +1,207 @@
+{
+  "dataset": "SetFit/go_emotions",
+  "model": "distilbert-base-uncased",
+  "labels": [
+    "joy",
+    "sadness",
+    "anger",
+    "fear",
+    "surprise",
+    "love",
+    "neutral",
+    "disgust"
+  ],
+  "thresholds": {
+    "joy": 0.4000000059604645,
+    "sadness": 0.6000000238418579,
+    "anger": 0.5199999809265137,
+    "fear": 0.25,
+    "surprise": 0.11999999731779099,
+    "love": 0.6700000166893005,
+    "neutral": 0.4099999964237213,
+    "disgust": 0.3799999952316284
+  },
+  "threshold": 0.5,
+  "split_sizes": {
+    "train": 5000,
+    "validation": 1000,
+    "test": 1000
+  },
+  "test": {
+    "accuracy": 0.846,
+    "precision_macro": 0.838,
+    "recall_macro": 0.829,
+    "f1_macro": 0.833,
+    "micro_precision": 0.852,
+    "micro_recall": 0.844,
+    "micro_f1": 0.848
+  },
+  "classification_report": {
+    "joy": {
+      "precision": 0.5,
+      "recall": 0.4358974358974359,
+      "f1-score": 0.4657534246575342,
+      "support": 39.0
+    },
+    "sadness": {
+      "precision": 0.6666666666666666,
+      "recall": 0.0625,
+      "f1-score": 0.11428571428571428,
+      "support": 32.0
+    },
+    "anger": {
+      "precision": 0.25,
+      "recall": 0.23076923076923078,
+      "f1-score": 0.24,
+      "support": 26.0
+    },
+    "fear": {
+      "precision": 0.14545454545454545,
+      "recall": 0.4,
+      "f1-score": 0.21333333333333335,
+      "support": 20.0
+    },
+    "surprise": {
+      "precision": 0.03523035230352303,
+      "recall": 0.5416666666666666,
+      "f1-score": 0.06615776081424936,
+      "support": 24.0
+    },
+    "love": {
+      "precision": 0.8,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8163265306122449,
+      "support": 48.0
+    },
+    "neutral": {
+      "precision": 0.5009487666034156,
+      "recall": 0.8380952380952381,
+      "f1-score": 0.6270783847980997,
+      "support": 315.0
+    },
+    "disgust": {
+      "precision": 0.23684210526315788,
+      "recall": 0.391304347826087,
+      "f1-score": 0.29508196721311475,
+      "support": 23.0
+    },
+    "micro avg": {
+      "precision": 0.852,
+      "recall": 0.844,
+      "f1-score": 0.848,
+      "support": 527.0
+    },
+    "macro avg": {
+      "precision": 0.838,
+      "recall": 0.829,
+      "f1-score": 0.833,
+      "support": 527.0
+    },
+    "weighted avg": {
+      "precision": 0.4795715039826135,
+      "recall": 0.681214421252372,
+      "f1-score": 0.5264065071568996,
+      "support": 527.0
+    },
+    "samples avg": {
+      "precision": 0.2805833333333333,
+      "recall": 0.3545,
+      "f1-score": 0.30179999999999996,
+      "support": 527.0
+    }
+  },
+  "confusion_matrices": [
+    [
+      [
+        944,
+        17
+      ],
+      [
+        22,
+        17
+      ]
+    ],
+    [
+      [
+        967,
+        1
+      ],
+      [
+        30,
+        2
+      ]
+    ],
+    [
+      [
+        956,
+        18
+      ],
+      [
+        20,
+        6
+      ]
+    ],
+    [
+      [
+        933,
+        47
+      ],
+      [
+        12,
+        8
+      ]
+    ],
+    [
+      [
+        620,
+        356
+      ],
+      [
+        11,
+        13
+      ]
+    ],
+    [
+      [
+        942,
+        10
+      ],
+      [
+        8,
+        40
+      ]
+    ],
+    [
+      [
+        422,
+        263
+      ],
+      [
+        51,
+        264
+      ]
+    ],
+    [
+      [
+        948,
+        29
+      ],
+      [
+        14,
+        9
+      ]
+    ]
+  ],
+  "training_mode": "quick subset - functionality check",
+  "class_weights": {
+    "joy": 5.687413215637207,
+    "sadness": 5.5369873046875,
+    "anger": 5.074314117431641,
+    "fear": 8.0,
+    "surprise": 6.461589336395264,
+    "love": 4.464176654815674,
+    "neutral": 1.4118843078613281,
+    "disgust": 6.490045547485352
+  },
+  "note": "Multi-label DistilBERT evaluation on the held-out test split. Per-emotion thresholds were selected using validation data only. Exact-match accuracy requires every predicted label for a sample to match its target labels."
+}
